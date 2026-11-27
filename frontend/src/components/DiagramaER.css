@@ -1,0 +1,105 @@
+.er-contenedor {
+  min-width: 0;
+}
+
+.er-leyenda {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 20px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.er-pk {
+  color: #fbbf24;
+}
+
+.er-fk {
+  color: #60a5fa;
+}
+
+.er-leyenda button {
+  background: #1e293b;
+  border: 1px solid #334155;
+  padding: 8px 14px;
+  border-radius: 7px;
+  color: #e2e8f0;
+}
+
+.er-scroll {
+  overflow: auto;
+  background-color: #0b101a;
+  background-image:
+    radial-gradient(#263244 1px, transparent 1px);
+  background-size: 20px 20px;
+  border: 1px solid #263244;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 25px;
+}
+
+.er-svg {
+  display: block;
+  width: 100%;
+  min-width: 1000px;
+}
+
+.er-nodo {
+  cursor: pointer;
+}
+
+.er-nodo:hover {
+  filter: brightness(1.2);
+}
+
+.er-contenedor h3 {
+  font-size: 17px;
+  color: #f8fafc;
+  margin-bottom: 15px;
+}
+
+.er-relaciones {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.er-relaciones article {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 18px;
+  overflow-wrap: anywhere;
+}
+
+.er-relaciones strong {
+  color: #60a5fa;
+  font-size: 13px;
+}
+
+.er-relaciones p {
+  color: #e2e8f0;
+  font-size: 13px;
+}
+
+.er-relaciones small {
+  color: #94a3b8;
+  font-family: Consolas, monospace;
+  font-size: 12px;
+}
+
+.er-estado {
+  color: #cbd5e1;
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .er-relaciones {
+    grid-template-columns: 1fr;
+  }
+}

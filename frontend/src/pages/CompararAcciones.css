@@ -1,0 +1,380 @@
+
+.comparacion-pagina {
+  padding: 32px;
+  max-width: 1700px;
+  margin: 0 auto;
+  min-width: 0;
+}
+
+.comparacion-encabezado {
+  margin-bottom: 30px;
+}
+
+.comparacion-etiqueta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #60a5fa;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.comparacion-encabezado h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #f8fafc;
+  margin: 10px 0;
+}
+
+.comparacion-encabezado p {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.comparacion-filtros {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 24px;
+  background: #111827;
+  border: 1px solid #263244;
+  border-radius: 14px;
+}
+
+.comparacion-campo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 180px;
+  gap: 12px;
+}
+
+.comparacion-campo label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.comparacion-campo input {
+  padding: 13px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: #0b101a;
+  color: #f8fafc;
+  color-scheme: dark;
+}
+
+.comparacion-flecha {
+  color: #64748b;
+  padding-bottom: 12px;
+}
+
+.comparacion-boton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px 20px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.comparacion-boton:hover {
+  background: #1d4ed8;
+}
+
+.comparacion-boton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.comparacion-ayuda {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #94a3b8;
+  margin: 14px 0 24px;
+}
+
+.comparacion-periodo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #60a5fa;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.comparacion-indicadores {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.comparacion-indicadores article {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #111827;
+  border: 1px solid #263244;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.comparacion-indicadores span {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.comparacion-indicadores strong {
+  font-size: 26px;
+  color: #f8fafc;
+}
+
+.comparacion-subtitulo {
+  font-size: 21px;
+  font-weight: 600;
+  margin: 30px 0 20px;
+  color: #f8fafc;
+}
+
+.comparacion-ranking {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.comparacion-ranking article {
+  background: #111827;
+  border: 1px solid #263244;
+  border-radius: 14px;
+  padding: 24px;
+}
+
+.comparacion-ranking-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.comparacion-posicion {
+  color: #60a5fa;
+  background: #172b48;
+  padding: 7px 12px;
+  border-radius: 7px;
+  font-weight: 600;
+}
+
+.comparacion-ranking h3 {
+  color: #f8fafc;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.comparacion-ranking p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin: 7px 0 16px;
+}
+
+.comparacion-rendimiento {
+  display: block;
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.comparacion-positivo {
+  color: #22c55e !important;
+}
+
+.comparacion-negativo {
+  color: #f87171 !important;
+}
+
+.comparacion-neutral {
+  color: #94a3b8 !important;
+}
+
+.comparacion-precios {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid #263244;
+  padding-top: 20px;
+  color: #64748b;
+}
+
+.comparacion-precios div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.comparacion-precios span {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.comparacion-precios b {
+  color: #f8fafc;
+  font-size: 17px;
+}
+
+.comparacion-diferencia {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.comparacion-tabla {
+  background: #111827;
+  border: 1px solid #263244;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-top: 24px;
+}
+
+.comparacion-tabla-titulo {
+  padding: 24px;
+}
+
+.comparacion-tabla-titulo h2 {
+  color: #f8fafc;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.comparacion-tabla-titulo p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.comparacion-tabla-scroll {
+  overflow-x: auto;
+}
+
+.comparacion-tabla table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.comparacion-tabla th {
+  color: #94a3b8;
+  background: #0f172a;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.comparacion-tabla td,
+.comparacion-tabla th {
+  padding: 17px;
+  text-align: left;
+  border-top: 1px solid #263244;
+}
+
+.comparacion-tabla td {
+  color: #e2e8f0;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.comparacion-tabla tr:hover td {
+  background: #172033;
+}
+
+.comparacion-interpretacion {
+  margin-top: 24px;
+  padding: 28px;
+  border: 1px solid #263244;
+  border-left: 4px solid #3b82f6;
+  border-radius: 12px;
+  background: #111827;
+}
+
+.comparacion-interpretacion h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #60a5fa;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.comparacion-interpretacion p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #cbd5e1;
+  margin-bottom: 10px;
+}
+
+.comparacion-interpretacion small {
+  display: block;
+  color: #94a3b8;
+  font-size: 12px;
+  border-top: 1px solid #263244;
+  padding-top: 16px;
+  margin-top: 20px;
+}
+
+.comparacion-error {
+  background: #451a1a;
+  color: #fca5a5;
+  padding: 18px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.comparacion-cargando {
+  text-align: center;
+  padding: 60px 20px;
+  background: #111827;
+  color: #94a3b8;
+  border-radius: 12px;
+}
+
+@media (max-width: 1200px) {
+  .comparacion-indicadores {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .comparacion-ranking {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .comparacion-pagina {
+    padding: 16px;
+  }
+
+  .comparacion-indicadores,
+  .comparacion-ranking {
+    grid-template-columns: 1fr;
+  }
+
+  .comparacion-filtros {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .comparacion-flecha {
+    display: none;
+  }
+}

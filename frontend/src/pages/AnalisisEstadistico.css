@@ -1,0 +1,254 @@
+
+.analisis-pagina {
+  padding: 32px;
+  max-width: 1700px;
+  margin: 0 auto;
+  min-width: 0;
+}
+
+.analisis-encabezado {
+  margin-bottom: 30px;
+}
+
+.analisis-etiqueta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #60a5fa;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.analisis-encabezado h1 {
+  color: #f8fafc;
+  font-size: 30px;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.analisis-encabezado p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.analisis-filtros {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 22px;
+  border: 1px solid #263244;
+  border-radius: 14px;
+  background: #111827;
+}
+
+.analisis-periodos {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.analisis-periodos button {
+  padding: 9px 14px;
+  color: #94a3b8;
+  background: transparent;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.analisis-periodos button:hover {
+  background: #1e293b;
+}
+
+.analisis-periodos button.activo {
+  color: white;
+  background: #2563eb;
+}
+
+.analisis-fechas {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.analisis-fechas label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.analisis-fechas input {
+  background: #0b101a;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 7px;
+  padding: 10px;
+  color-scheme: dark;
+}
+
+.analisis-boton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #2563eb;
+  color: white;
+  border-radius: 7px;
+  padding: 12px 18px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.analisis-pagina button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.analisis-periodo-real {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 24px 0;
+  color: #60a5fa;
+  font-size: 13px;
+}
+
+.analisis-resumen {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.analisis-resumen article {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 24px;
+  border: 1px solid #263244;
+  border-radius: 12px;
+  background: #111827;
+}
+
+.analisis-resumen span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.analisis-resumen strong {
+  color: #f8fafc;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.analisis-tabla-card,
+.analisis-interpretacion,
+.analisis-metodologia {
+  background: #111827;
+  border: 1px solid #263244;
+  border-radius: 14px;
+  padding: 24px;
+  margin-top: 24px;
+}
+
+.analisis-tabla-card h2,
+.analisis-metodologia h2 {
+  color: #f8fafc;
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.analisis-tabla-card p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.analisis-interpretacion {
+  border-left: 4px solid #3b82f6;
+}
+
+.analisis-interpretacion h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #60a5fa;
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.analisis-interpretacion p {
+  color: #cbd5e1;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.analisis-metodologia > div {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid #263244;
+}
+
+.analisis-metodologia strong {
+  color: #60a5fa;
+  text-transform: capitalize;
+  font-size: 13px;
+}
+
+.analisis-metodologia span {
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.analisis-error {
+  background: #451a1a;
+  color: #fca5a5;
+  padding: 18px;
+  border-radius: 8px;
+  margin-top: 24px;
+}
+
+.analisis-cargando {
+  background: #111827;
+  color: #94a3b8;
+  text-align: center;
+  padding: 70px 20px;
+  border-radius: 12px;
+  margin-top: 24px;
+}
+
+@media (max-width: 1200px) {
+  .analisis-resumen {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .analisis-pagina {
+    padding: 16px;
+  }
+
+  .analisis-resumen {
+    grid-template-columns: 1fr;
+  }
+
+  .analisis-fechas {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .analisis-metodologia > div {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}

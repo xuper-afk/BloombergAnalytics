@@ -1,0 +1,63 @@
+
+.grafico-financiero {
+  width: 100%;
+  min-width: 0;
+  background: #111827;
+  border: 1px solid #263244;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.grafico-contenedor {
+  width: 100%;
+  height: 480px;
+  min-width: 0;
+}
+
+.grafico-leyenda {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 18px 24px;
+  border-bottom: 1px solid #263244;
+}
+
+.grafico-leyenda span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.leyenda-verde,
+.leyenda-roja {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.leyenda-verde {
+  background: #22c55e;
+}
+
+.leyenda-roja {
+  background: #ef4444;
+}
+
+.grafico-nota {
+  padding: 16px 24px;
+  color: #64748b;
+  font-size: 12px;
+  border-top: 1px solid #263244;
+}
+
+.grafico-vacio {
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+}

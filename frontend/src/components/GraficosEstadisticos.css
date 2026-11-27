@@ -1,0 +1,145 @@
+
+.estadisticos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin: 25px 0;
+}
+
+.estadistico-card {
+  min-width: 0;
+  padding: 24px;
+  background: #111827;
+  border: 1px solid #263244;
+  border-radius: 14px;
+}
+
+.estadistico-completo {
+  grid-column: 1 / -1;
+}
+
+.estadistico-card h2 {
+  color: #f8fafc;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.estadistico-card p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.estadistico-chart {
+  width: 100%;
+  height: 320px;
+  min-width: 0;
+}
+
+.estadistico-grande {
+  height: 420px;
+}
+
+.estadistico-boxplot {
+  width: 100%;
+  max-height: 480px;
+  display: block;
+}
+
+.estadistico-matriz {
+  display: grid;
+  grid-template-columns: 65px repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: 7px;
+  margin-top: 30px;
+}
+
+.estadistico-matriz-fila {
+  display: contents;
+}
+
+.estadistico-matriz strong {
+  color: #94a3b8;
+  text-align: center;
+  font-size: 13px;
+}
+
+.estadistico-matriz-celda {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 78px;
+  border-radius: 8px;
+  color: #f8fafc;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.estadistico-correlacion-leyenda {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.estadistico-tabla-scroll {
+  overflow-x: auto;
+}
+
+.estadistico-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.estadistico-tabla th,
+.estadistico-tabla td {
+  padding: 15px;
+  border-bottom: 1px solid #263244;
+  text-align: right;
+  font-size: 13px;
+}
+
+.estadistico-tabla th {
+  background: #0f172a;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.estadistico-tabla td {
+  color: #e2e8f0;
+}
+
+.estadistico-tabla td:first-child,
+.estadistico-tabla th:first-child {
+  text-align: left;
+}
+
+@media (max-width: 1100px) {
+  .estadisticos-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .estadistico-card {
+    padding: 14px;
+  }
+
+  .estadistico-chart {
+    height: 270px;
+  }
+
+  .estadistico-matriz {
+    grid-template-columns: 45px repeat(3, minmax(0, 1fr));
+  }
+
+  .estadistico-matriz-celda {
+    font-size: 11px;
+  }
+}

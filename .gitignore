@@ -1,0 +1,45 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Datos financieros de Bloomberg
+data/raw/
+data/processed/
+data/rejected/
+
+# Copias de seguridad SQL Server
+database/backup/
+*.bak
+*.mdf
+*.ldf
+*.trn
+
+# Archivos generados
+tests/reportes/
+*.log
+*.xlsx
+*.csv
+*.pdf
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
